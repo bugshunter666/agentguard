@@ -1,0 +1,20 @@
+{
+  "name": "agentguard",
+  "version": "1.0.0",
+  "description": "A Safe module that gives an autonomous agent a bounded spending mandate",
+  "scripts": {
+    "compile": "node scripts/compile.js",
+    "test": "node scripts/compile.js && node ./node_modules/mocha/bin/mocha.js",
+    "deploy": "node scripts/compile.js && node scripts/deploy.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "ethers": "^6.13.4",
+    "ganache": "^7.9.2",
+    "mocha": "^10.8.2",
+    "solc": "0.8.24"
+  }
+}
