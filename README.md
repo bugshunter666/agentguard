@@ -1,5 +1,7 @@
 # AgentGuard
 
+[![ci](https://github.com/bugshunter666/agentguard/actions/workflows/ci.yml/badge.svg)](https://github.com/bugshunter666/agentguard/actions/workflows/ci.yml)
+
 A Safe module that gives an autonomous agent a **bounded spending mandate** instead of a private key.
 
 If you let an agent pay for things, the usual options are bad: hand it the Safe's key (total control),
